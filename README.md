@@ -37,4 +37,6 @@ La aplicación está publicada en https://mesa-ayuda-gilt.vercel.app y usa la AP
 2. En *Environment Variables* agrega `VITE_API_URL` con la URL de la API en Render más `/api` (por ejemplo `https://mesa-ayuda-api.onrender.com/api`). Si la cambias, vuelve a desplegar, porque Vite la fija al compilar.
 3. Copia la URL que te da Vercel y ponla como `CORS_ORIGIN` de la API en Render, sin `/` al final.
 
+Vercel está conectado a este repositorio: cada cambio que llega a `main` se publica solo en unos minutos.
+
 `frontend/vercel.json` hace que cualquier ruta (como `/supervisor/cola`) cargue la aplicación, así funcionan los enlaces directos y recargar la página.
