@@ -31,6 +31,8 @@ Para iniciar sesión la API debe estar encendida: sigue los pasos del README de 
 
 ## Despliegue en Vercel
 
+La aplicación está publicada en https://mesa-ayuda-gilt.vercel.app y usa la API de https://mesa-ayuda-api-2uei.onrender.com/api (las cuentas de prueba son las del README del backend).
+
 1. En Vercel, importa este repositorio y elige `frontend` como *Root Directory*. Vercel reconoce Vite: compila con `npm run build` y publica la carpeta `dist`.
 2. En *Environment Variables* agrega `VITE_API_URL` con la URL de la API en Render más `/api` (por ejemplo `https://mesa-ayuda-api.onrender.com/api`). Si la cambias, vuelve a desplegar, porque Vite la fija al compilar.
 3. Copia la URL que te da Vercel y ponla como `CORS_ORIGIN` de la API en Render, sin `/` al final.
