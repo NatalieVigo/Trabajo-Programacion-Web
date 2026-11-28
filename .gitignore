@@ -12,6 +12,9 @@ docs/
 .env.*
 !.env.example
 
+# Vínculo local con el proyecto de Vercel (vercel link)
+.vercel/
+
 # Logs
 npm-debug.log*
 yarn-debug.log*
