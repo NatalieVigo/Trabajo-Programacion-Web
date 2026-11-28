@@ -28,3 +28,11 @@ npm run dev
 Luego abre http://localhost:5173 en el navegador.
 
 Para iniciar sesión la API debe estar encendida: sigue los pasos del README de [Trabajo-Programacion-Web-backend](https://github.com/NatalieVigo/Trabajo-Programacion-Web-backend).
+
+## Despliegue en Vercel
+
+1. En Vercel, importa este repositorio y elige `frontend` como *Root Directory*. Vercel reconoce Vite: compila con `npm run build` y publica la carpeta `dist`.
+2. En *Environment Variables* agrega `VITE_API_URL` con la URL de la API en Render más `/api` (por ejemplo `https://mesa-ayuda-api.onrender.com/api`). Si la cambias, vuelve a desplegar, porque Vite la fija al compilar.
+3. Copia la URL que te da Vercel y ponla como `CORS_ORIGIN` de la API en Render, sin `/` al final.
+
+`frontend/vercel.json` hace que cualquier ruta (como `/supervisor/cola`) cargue la aplicación, así funcionan los enlaces directos y recargar la página.
